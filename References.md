@@ -2,3 +2,4 @@
 * carp: https://github.com/carp-lang/Carp
 * scopes: https://lritterdevlog.hashbase.io/, https://bitbucket.org/duangle/scopes/wiki/Home
 * terra: http://terralang.org/
+* zig: https://ziglang.org/
