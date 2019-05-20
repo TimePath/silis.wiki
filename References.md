@@ -1,5 +1,7 @@
 * c-amplify: http://voodoo-slide.blogspot.com/2010/01/amplifying-c.html, https://github.com/deplinenoise/c-amplify
 * carp: https://github.com/carp-lang/Carp
 * scopes: https://lritterdevlog.hashbase.io/, https://bitbucket.org/duangle/scopes/wiki/Home
+* onelang: https://github.com/koczkatamas/onelang
+* progsbase: https://www.progsbase.com/
 * terra: http://terralang.org/
 * zig: https://ziglang.org/
