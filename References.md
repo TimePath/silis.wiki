@@ -4,6 +4,7 @@
 * haul3: https://github.com/hotkeymuc/haul3
 * scopes: https://lritterdevlog.hashbase.io/, https://bitbucket.org/duangle/scopes/wiki/Home
 * onelang: https://github.com/koczkatamas/onelang
+* prepack: https://github.com/facebook/prepack
 * progsbase: https://www.progsbase.com/
 * terra: http://terralang.org/
 * zig: https://ziglang.org/
