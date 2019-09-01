@@ -2,6 +2,7 @@
 * carp: https://github.com/carp-lang/Carp
 * dale: https://github.com/tomhrr/dale
 * haul3: https://github.com/hotkeymuc/haul3
+* impala: https://anydsl.github.io/Impala.html
 * scopes: https://lritterdevlog.hashbase.io/, https://bitbucket.org/duangle/scopes/wiki/Home
 * onelang: https://github.com/koczkatamas/onelang
 * prepack: https://github.com/facebook/prepack
