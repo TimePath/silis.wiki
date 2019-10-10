@@ -7,5 +7,6 @@
 * onelang: https://github.com/koczkatamas/onelang
 * prepack: https://github.com/facebook/prepack
 * progsbase: https://www.progsbase.com/
+* shen: http://shenlanguage.org/
 * terra: http://terralang.org/
 * zig: https://ziglang.org/
