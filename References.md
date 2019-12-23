@@ -10,3 +10,4 @@
 * shen: http://shenlanguage.org/
 * terra: http://terralang.org/
 * zig: https://ziglang.org/
+* https://github.com/dundalek/awesome-lisp-languages
