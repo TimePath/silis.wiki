@@ -5,6 +5,7 @@
 * impala: https://anydsl.github.io/Impala.html
 * scopes: https://lritterdevlog.hashbase.io/, https://bitbucket.org/duangle/scopes/wiki/Home
 * onelang: https://github.com/koczkatamas/onelang
+* pharo: https://pharo.org/
 * prepack: https://github.com/facebook/prepack
 * progsbase: https://www.progsbase.com/
 * shen: http://shenlanguage.org/
